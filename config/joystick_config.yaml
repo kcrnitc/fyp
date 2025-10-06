@@ -1,0 +1,24 @@
+# Joystick configuration parameters
+joy_to_cmd_vel:
+  ros__parameters:
+    # Velocity scaling factors
+    linear_scale: 2.0    # Maximum linear velocity (m/s)
+    angular_scale: 2.0   # Maximum angular velocity (rad/s)
+    
+    # Joystick axis mapping (typical gamepad layout)
+    linear_axis: 1       # Left stick vertical (up/down for forward/backward)
+    angular_axis: 0      # Left stick horizontal (left/right for turning)
+    
+    # Button mapping
+    enable_button: 0     # A button (must be held to move robot)
+    
+joy_node:
+  ros__parameters:
+    # Joystick device path
+    dev: "/dev/input/js0"
+    
+    # Deadzone to ignore small stick movements
+    deadzone: 0.1
+    
+    # Publish rate (Hz)
+    autorepeat_rate: 20.0

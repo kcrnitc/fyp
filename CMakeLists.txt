@@ -7,11 +7,15 @@ install(DIRECTORY launch meshes models urdf worlds rviz
     DESTINATION share/${PROJECT_NAME}/
 )
 
+install(DIRECTORY worlds/models/
+    DESTINATION share/${PROJECT_NAME}/models/
+)
+
 install( DIRECTORY config/
          DESTINATION share/${PROJECT_NAME}/config)
          
          
-install(PROGRAMS scripts/remapper.py
+install(PROGRAMS scripts/remapper.py scripts/joy_to_cmd_vel.py
         DESTINATION lib/${PROJECT_NAME})
 
 ament_package()
